@@ -17,7 +17,7 @@ Question:
     if intent in ["PRICING_INTENT", "DEMO_INTENT"]:
        return (
     "I can share detailed pricing or set up a quick demo.\n"
-    "If you’d like, please share your email and company name."
+    "If youd like, please share your email and company name."
 )
 
     return "Can you clarify what you're looking for?"

@@ -7,16 +7,16 @@ Classify the intent into one of:
 PRODUCT_QUERY
 PRICING_INTENT
 DEMO_INTENT
-LOW_INTENT
 SUPPORT
+LOW_INTENT
 
-Respond ONLY in JSON.
+Return ONLY JSON like:
+{{ "intent": "PRICING_INTENT" }}
 
-Message: "{message}"
+Message:
+"{message}"
 """
-    response = call_llm(prompt)
-
     try:
-        return json.loads(response)
+        return json.loads(call_llm(prompt))
     except:
         return {"intent": "LOW_INTENT"}
